@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
@@ -39,6 +38,10 @@
     .profile-photo figcaption {color:var(--muted); font-size:.75rem; line-height:1.45; margin-top:8px;}
     .profile-photo figcaption a {color:var(--link);}
     @media (max-width:620px) {.intro {flex-direction:column-reverse; gap:22px;} .profile-photo {width:100%; max-width:295px; flex:auto;} .profile-photo img {height:255px;} }
+
+    .cert-list li { margin-bottom:5px; font-size:.94rem; line-height:1.55; }
+    .cert-org { font-weight:600; }
+    .cert-year { color:var(--muted); white-space:nowrap; }
 </style>
 </head>
 <body>
@@ -80,11 +83,11 @@
 <section id="recognition"><h2>Honours &amp; Recognition</h2><ul>
 <li><strong>100 Women ICT Role Models in Catalonia (100 Dones TIC Referents)</strong><span class="meta">2026 · Instituto Más Mujeres</span><a class="inline-link" href="https://institutomasmujeres.com/listado-100-mujeres-tic-referentes-en-cataluna-2026/" rel="noopener noreferrer" target="_blank">Directory ↗</a></li>
 <li><strong>Special Mention in Cybersecurity — DonaTIC Awards</strong><span class="meta">2025 · Generalitat de Catalunya</span><a class="inline-link" href="https://politiquesdigitals.gencat.cat/ca/ciutadania/donatic/premis-dona-tic/guardonades2025/" rel="noopener noreferrer" target="_blank">Award announcement ↗</a></li>
-</ul></section><section id="affiliations"><h2>Professional Engagement &amp; Outreach</h2><ul>
-<li><strong>Post-Quantum Cryptography (PQC) Expert Pool</strong><span class="meta">2026–present · European Cybersecurity Competence Centre (ECCC)</span>Admitted to the ECCC expert pool for post-quantum cryptography.</li>
-<li><strong>Young IT Girls</strong><span class="meta">Volunteering · Barcelona</span>Supporting activities that encourage girls to explore technology and engineering.</li>
-<li><strong>Science Fellows</strong><span class="meta">Fundació Catalunya La Pedrera</span>Member of the foundation's science alumni community.</li>
-<li><strong>Bojos per les Noves Tecnologies</strong><span class="meta">Fundació Catalunya La Pedrera · Science outreach programme</span>Participated in the Bojos per la Ciència programme during secondary education. <a class="inline-link" href="https://fundaciocatalunya-lapedrera.com/ca/bojos-ciencia" rel="noopener noreferrer" target="_blank">Programme ↗</a></li>
+</ul></section><section id="affiliations"><h2>Affiliations &amp; Volunteering</h2><ul>
+<li><strong>Post-Quantum Cryptography (PQC) Expert Pool</strong><span class="meta">2026–present · European Cybersecurity Competence Centre (ECCC)</span> Admitted to the ECCC expert pool for post-quantum cryptography.</li>
+<li><strong>Young IT Girls</strong><span class="meta">Volunteering · Barcelona</span> Supporting activities that encourage girls to explore technology and engineering.</li>
+<li><strong>Science Fellows</strong><span class="meta">Fundació Catalunya La Pedrera</span> Member of the foundation's science alumni community.</li>
+
 </ul></section>
 <section id="speaking">
 <h2>Selected Talks</h2>
@@ -114,20 +117,20 @@
 </section>
 <section id="education">
 <h2>Education</h2>
-<ul>
-<li><strong>PhD in Post-Quantum Cryptography</strong> <span class="meta">University of Lleida · In progress</span></li>
-<li><strong>Postgraduate Degree in IT Project Management</strong> <span class="meta">Universitat Oberta de Catalunya · 2025</span></li>
-<li><strong>MSc in Cybersecurity and Privacy</strong> <span class="meta">Universitat Oberta de Catalunya · 2022</span></li>
-<li><strong>BSc in Computer Engineering</strong> <span class="meta">Universitat Autònoma de Barcelona · 2021</span></li>
-</ul>
 
-</section><section id="certifications"><h2>Certifications &amp; Training</h2><ul>
-<li><strong>Quantum-safe Digital Infrastructures: Technical Challenges and Solutions</strong><span class="meta">Delft University of Technology · 2025</span></li>
-<li><strong>Certified Cloud Security Professional (CCSP)</strong><span class="meta">ISMS Forum · 2024</span></li>
-<li><strong>SCA in SUSE NeuVector 5</strong><span class="meta">SUSE</span></li>
-<li><strong>Microsoft Certified: Security, Compliance, and Identity Fundamentals</strong><span class="meta">Microsoft · 2024</span></li>
-<li><strong>Microsoft Certified: Azure Fundamentals</strong><span class="meta">Microsoft · 2023</span></li>
-<li><strong>Microsoft Certified: Dynamics 365 Fundamentals (ERP)</strong><span class="meta">Microsoft · 2022</span></li>
+<ul>
+<li><strong>PhD Programme in Engineering and Information Technology</strong><span class="meta">Universitat de Lleida · 2025–present</span>Research focus: post-quantum cryptography, Cryptography &amp; Graphs Research Group.</li>
+<li><strong>Postgraduate Degree in IT Project Management</strong><span class="meta">Universitat Oberta de Catalunya · 2024–2025</span></li>
+<li><strong>Master's Degree in Cybersecurity and Privacy</strong><span class="meta">Universitat Oberta de Catalunya · 2021–2022</span></li>
+<li><strong>Bachelor's Degree in Computer Engineering</strong><span class="meta">Universitat Autònoma de Barcelona · 2016–2021</span></li>
+<li><strong>Bojos per les Noves Tecnologies</strong><span class="meta">La Salle Campus Barcelona · Fundació Catalunya La Pedrera · 2014–2015</span>Pre-university science and technology enrichment programme. <a class="inline-link" href="https://fundaciocatalunya-lapedrera.com/ca/bojos-ciencia" rel="noopener noreferrer" target="_blank">Programme ↗</a></li>
+</ul></section><section id="certifications"><h2>Certifications &amp; Training</h2><ul class="cert-list">
+<li><span class="cert-org">TU Delft</span> · Quantum-safe Digital Infrastructures: Technical Challenges and Solutions <span class="cert-year">· 2025</span></li>
+<li><span class="cert-org">SUSE</span> · SCA in SUSE NeuVector 5 <span class="cert-year">· 2025</span></li>
+<li><span class="cert-org">ISMS Forum</span> · Certified Cloud Security Professional (CCSP) <span class="cert-year">· 2024</span></li>
+<li><span class="cert-org">Microsoft</span> · Security, Compliance, and Identity Fundamentals <span class="cert-year">· 2024</span></li>
+<li><span class="cert-org">Microsoft</span> · Azure Fundamentals <span class="cert-year">· 2023</span></li>
+<li><span class="cert-org">Microsoft</span> · Dynamics 365 Fundamentals (ERP) <span class="cert-year">· 2022</span></li>
 </ul></section>
 <section id="contact">
 <h2>Contact</h2>
